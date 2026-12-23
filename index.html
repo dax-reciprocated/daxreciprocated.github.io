@@ -1,18 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080a0c">
-<meta name="description" content="The Exotic Veteran™ Field Manual by DAX Reciprocated LLC. Plain-English VA disability claims education, Claim Autopsy™ training and practical worksheets.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="The Exotic Veteran™ Field Manual | Stop Guessing. Start Understanding.">
-<meta property="og:description" content="Veteran-to-Veteran VA disability education. Learn the language of evidence, examinations and VA decision letters.">
-<meta property="og:url" content="https://daxreciprocated.com/">
-
 <title>The Exotic Veteran™ Field Manual | DAX Reciprocated</title>
-
+<meta name="description" content="VA disability claims explained in plain English by an Army Veteran and former VSO. Evidence, C&amp;P exams, decision letters and Code Sheets.">
+<link rel="canonical" href="https://daxreciprocated.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Exotic Veteran™ Field Manual | DAX Reciprocated">
+<meta property="og:description" content="VA disability claims explained in plain English by an Army Veteran and former VSO. Evidence, C&amp;P exams, decision letters and Code Sheets.">
+<meta property="og:url" content="https://daxreciprocated.com/">
+<meta property="og:image" content="https://daxreciprocated.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root {
   color-scheme:dark;
@@ -360,506 +360,152 @@ footer a {color:#edca89}
   html {scroll-behavior:auto}
   .button {transition:none}
 }
+
+/* December 2026 update */
+.nav-links a{display:inline-flex;align-items:center;min-height:44px}
+.top{padding:64px 0 68px;display:grid;grid-template-columns:1.25fr .75fr;grid-template-areas:"head cover" "act cover";column-gap:56px;align-items:start}
+.top .head{grid-area:head;align-self:end}.top .act{grid-area:act}.top .cov{grid-area:cover;align-self:center}
+.top h1{font-size:clamp(2.15rem,6vw,4.7rem)}.top h1 span{color:var(--accent)}
+.cov img{display:block;width:100%;height:auto;border:1px solid #725a36;box-shadow:0 18px 44px #000a}
+.trust{margin:0;color:#dad5c9;font-weight:700}
+.pages{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px}
+.pages a{display:block;scroll-snap-align:start;color:var(--muted);text-decoration:none;font-size:.9rem}
+.pages img{display:block;width:100%;height:auto;border-radius:4px;margin-bottom:8px}
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;list-style:none;padding:0;margin:0}
+.chapters li{margin:0;padding:13px 0;border-bottom:1px solid #2f2c27;display:grid;grid-template-columns:38px 1fr}
+.chapters b{color:var(--accent)}
+.who{display:grid;grid-template-columns:300px 1fr;gap:42px;align-items:center}
+.who img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #725a36}
+.who p{max-width:640px}.who h2{margin-bottom:14px}
+.lead{font-size:1.08rem;color:#dad5c9;max-width:680px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.steps li{margin:0;padding:18px;background:#18191a;border:1px solid #463d2d;border-radius:8px}
+.steps strong{display:block;color:var(--accent)}
+@media(max-width:830px){.chapters,.steps{grid-template-columns:1fr 1fr}.who{grid-template-columns:200px 1fr;gap:26px}}
+@media(max-width:600px){
+ .nav{flex-direction:row;align-items:center;flex-wrap:wrap;gap:0 14px;padding:12px 0 4px}.nav-links{gap:0 18px}
+ .top{padding:26px 0 44px;grid-template-columns:138px minmax(0,1fr);grid-template-areas:"head head" "cover act";column-gap:18px}
+ .top .actions{margin:0 0 12px;display:grid}.top .button{padding:11px 12px}.top .cov{align-self:start}
+ .chapters,.steps,.who{grid-template-columns:1fr}.who img{max-width:260px}
+ .buy-panel .button{width:100%}
+}
 </style>
 </head>
-
 <body>
-
 <header class="wrap nav">
-  <a class="brand" href="#top">
-    DAX RECIPROCATED
-    <small>THE EXOTIC VETERAN™</small>
-  </a>
-
+  <a class="brand" href="/">THE EXOTIC VETERAN™<small>DAX RECIPROCATED LLC</small></a>
   <nav class="nav-links" aria-label="Main navigation">
-    <a href="#inside">The Book</a>
-    <a href="#resources">Free Resources</a>
-    <a href="va-decision-letter-guide.html">
-      Decision Letter Guide
-    </a>
-    <a data-goatcounter-click="facebook-group-home" href="https://www.facebook.com/share/g/18bo1Lu1gm/"
-       target="_blank" rel="noopener noreferrer">
-      Veteran Community
-    </a>
-    <a href="#about">About</a>
-    <a href="#faq">Questions</a>
-    <a href="#contact">Contact</a>
+    <a href="/#book">The Book</a>
+    <a href="/checklist.html">Free Checklist</a>
+    <a href="/#about">About</a>
   </nav>
 </header>
 
-<main id="top">
-
-  <!-- HERO -->
-  <div class="wrap hero">
-    <div>
-      <p class="eyebrow" id="launch-status">
-        Available Now • Digital Edition
-      </p>
-
-      <h1>
-        STOP GUESSING.<br>
-        <span>START UNDERSTANDING.</span>
-      </h1>
-
-      <p class="subtitle">
-        The Quit Fuckin' Around Method™ — an Exotic Veteran™
-        Field Manual for understanding VA disability claims
-        in plain English.
-      </p>
-
-      <p class="supporting">
-        Evidence. C&P examinations. VA decision letters.
-        The Claim Autopsy™. The questions nobody explained
-        when you took the uniform off. Written by a Veteran
-        and former Veterans Service Officer.
-      </p>
-
-      <div class="actions">
-        <a data-goatcounter-click="buy-home-1" class="button" id="primary-buy" data-buy
-           href="https://payhip.com/b/vZP72">
-          Get the Field Manual — $49
-        </a>
-
-        <a class="button secondary" href="#resources">
-          Free Veteran Resources
-        </a>
-      </div>
-
-      <p class="note" id="availability-note">
-        $49 one-time digital purchase • Secure Payhip checkout
-        and automatic PDF delivery.
-      </p>
+<main>
+<div class="wrap top">
+  <div class="head">
+    <h1>Stop guessing. <span>Start understanding.</span></h1>
+    <p class="subtitle">VA disability claims in plain English, from an Army Veteran and former VSO who got tired of watching Veterans get confused by their own paperwork.</p>
+  </div>
+  <div class="cov"><img src="/img/cover.jpg" width="720" height="993" alt="Cover of The Exotic Veteran Field Manual: The Quit Fuckin' Around Method"></div>
+  <div class="act">
+    <div class="actions">
+      <a class="button" data-goatcounter-click="buy-home-1" href="https://payhip.com/b/vZP72" rel="noopener noreferrer">Get the Field Manual, $49</a>
+      <a class="button secondary" data-goatcounter-click="to-checklist-page" href="/checklist.html">Get the free checklist</a>
     </div>
+    <p class="note">PDF download. 13 chapters, 5 worksheets, over 110 pages.</p>
+  </div>
+</div>
 
-    <!-- BOOK COVER CONCEPT -->
-    <div class="book-scene"
-         aria-label="Illustrated Field Manual cover concept">
-      <div class="book">
-        <div>
-          <div class="series">THE EXOTIC VETERAN™</div>
-          <div class="seal" style="margin-top:16px">
-            FIELD MANUAL
-          </div>
-        </div>
-
-        <div class="large">
-          THE QUIT<br>
-          <em>FUCKIN'</em><br>
-          AROUND<br>
-          METHOD™
-        </div>
-
-        <div>
-          <p class="tiny">
-            STOP GUESSING.<br>
-            START UNDERSTANDING.
-          </p>
-          <p class="tiny" style="margin-bottom:0">
-            DAX RECIPROCATED LLC
-          </p>
-        </div>
-      </div>
+<section id="book">
+  <div class="wrap">
+    <h2>Look inside</h2>
+    <p class="section-lead">Real pages from the book. Tap one to read it full size.</p>
+    <div class="pages" tabindex="0" role="group" aria-label="Sample pages">
+      <a data-goatcounter-click="sample-page-8" href="/img/page-8.jpg"><img src="/img/page-8.jpg" width="900" height="1241" loading="lazy" alt="Page 8, the opening of Chapter 1: Why Most Veterans Lose Before They Ever Submit a Claim">Why most Veterans lose early</a>
+      <a data-goatcounter-click="sample-page-12" href="/img/page-12.jpg"><img src="/img/page-12.jpg" width="900" height="1241" loading="lazy" alt="Page 12, misconceptions three through five">The bad advice you've heard</a>
+      <a data-goatcounter-click="sample-page-59" href="/img/page-59.jpg"><img src="/img/page-59.jpg" width="900" height="1241" loading="lazy" alt="Page 59, From My Desk: did you bring your decision letter?">Reading your decision letter</a>
     </div>
   </div>
+</section>
 
-  <!-- BOOK FEATURES -->
-  <section id="inside">
-    <div class="wrap">
-      <p class="eyebrow">What you're getting</p>
+<section>
+  <div class="wrap">
+    <h2>What's in the book</h2>
+    <p class="section-lead">Thirteen chapters, from before you file to what to do after 100%.</p>
+    <ol class="chapters"><li><b>1</b><span>Why Most Veterans Lose Before They Ever Submit a Claim</span></li><li><b>2</b><span>The Biggest Misconceptions</span></li><li><b>3</b><span>How the VA Really Makes Decisions</span></li><li><b>4</b><span>Identify It</span></li><li><b>5</b><span>Prove It</span></li><li><b>6</b><span>Connect It</span></li><li><b>7</b><span>Explain It</span></li><li><b>8</b><span>Your Medical Evidence</span></li><li><b>9</b><span>Understanding C&amp;P Examinations</span></li><li><b>10</b><span>Three Types of C&amp;P Examinations</span></li><li><b>11</b><span>Understanding Your VA Decision Letter</span></li><li><b>12</b><span>The VA Rating Code Sheet</span></li><li><b>13</b><span>Welcome to the Hondo Club</span></li></ol>
+    <p class="lead" style="margin-top:28px">You also get five worksheets: an Evidence Map, a C&amp;P Preparation Page, a Claim Autopsy™ Worksheet, a VA Records Folder Checklist and the Hondo Club Audit. Chapter 11 walks you through a full Claim Autopsy™ on a fictional denial.</p>
+    <div class="actions"><a class="button" data-goatcounter-click="buy-home-2" href="https://payhip.com/b/vZP72" rel="noopener noreferrer">Get the Field Manual, $49</a></div>
+  </div>
+</section>
 
-      <h2>Not another wall of VA jargon.</h2>
-
-      <p class="section-lead">
-        This Field Manual is built to make complex concepts
-        understandable and give you tools for organizing your
-        own thinking. It doesn't promise approvals, percentages,
-        or outcomes.
-      </p>
-
-      <div class="grid">
-        <div class="card">
-          <div class="n">01 / THE FOUNDATION</div>
-          <h3>Understand the evidence</h3>
-          <p>
-            Learn how conditions, severity, service connection
-            and supporting records fit together.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="n">02 / C&P EXAMS</div>
-          <h3>Know the purpose of the questions</h3>
-          <p>
-            Plain-English explanations of common examination
-            categories and truthful preparation.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="n">03 / CLAIM AUTOPSY™</div>
-          <h3>Learn to read the decision</h3>
-          <p>
-            Follow a fictional training case to identify what
-            VA considered, decided and explained.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="n">04 / THE PAPER TRAIL</div>
-          <h3>Understand the Code Sheet</h3>
-          <p>
-            Understand the kinds of rating information it may
-            contain and why organized records matter.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="n">05 / HONDO CLUB</div>
-          <h3>Understand the award</h3>
-          <p>
-            Learn why compensation at the 100% rate and
-            Permanent & Total status aren't interchangeable.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="n">06 / FIELD TOOLS</div>
-          <h3>Put the lessons to work</h3>
-          <p>
-            Evidence Map, Claim Autopsy™ worksheet,
-            C&P preparation page and records checklists.
-          </p>
-        </div>
-      </div>
+<section id="about">
+  <div class="wrap who">
+    <img src="/img/exotic-veteran.jpg" width="640" height="800" loading="lazy" alt="The Exotic Veteran, author of the Field Manual, outdoors in sunglasses and a black T-shirt">
+    <div>
+      <h2>Who's telling you this?</h2>
+      <p class="lead">I'm an Army Veteran and a former Veterans Service Officer. I've sat across the desk from hundreds of Veterans holding a decision letter nobody ever explained to them.</p>
+      <p>The same questions came up every time. Why did I get denied? What's a nexus? What the hell does this letter mean?</p>
+      <p>So I wrote down the answers the way I'd say them to you in person. No VA jargon, no promises about your rating, and yes, some cussing.</p>
+      <p>If anybody asks where you learned it, tell them: "It's from Row-boy-tow. It's Exotic!"</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- FOUR-STEP METHOD -->
-  <section>
-    <div class="wrap feature">
-      <div>
-        <p class="eyebrow">The method</p>
-
-        <h2>Facts first. Then understanding.</h2>
-
-        <p class="section-lead">
-          The four-step method is an educational way to make
-          sense of the evidence. It isn't a VA-required filing
-          sequence or a substitute for advice from an
-          accredited representative.
-        </p>
-      </div>
-
-      <div class="method">
-        <div>
-          <strong>01 IDENTIFY IT</strong>
-          <span>What condition is involved?</span>
-        </div>
-
-        <div>
-          <strong>02 PROVE IT</strong>
-          <span>What documents its effects?</span>
-        </div>
-
-        <div>
-          <strong>03 CONNECT IT</strong>
-          <span>
-            What supports the relationship to service,
-            when applicable?
-          </span>
-        </div>
-
-        <div>
-          <strong>04 EXPLAIN IT</strong>
-          <span>Can you understand what the evidence says?</span>
-        </div>
-      </div>
+<section id="resources">
+  <div class="wrap">
+    <h2>Free stuff</h2>
+    <p class="section-lead">Start here if you're not ready to buy anything. That's fine.</p>
+    <div class="actions">
+      <a class="button" data-goatcounter-click="to-checklist-page" href="/checklist.html">Claim Prep Checklist</a>
+      <a class="button secondary" href="/calculator.html">VA Rating Calculator</a>
+      <a class="button secondary" href="/va-decision-letter-guide.html">Decision Letter Guide</a>
+      <a class="button secondary" data-goatcounter-click="facebook-group-home" href="https://www.facebook.com/share/g/18bo1Lu1gm/" target="_blank" rel="noopener noreferrer">Facebook Community</a>
     </div>
-  </section>
+    <p class="note">Please don't post medical records, claim files or Social Security numbers in the Facebook group.</p>
+    <br>
+    <div class="panel">
+  <h3>Need help with your own claim?</h3>
+  <p>I don't review individual claims, prepare paperwork or represent Veterans. A VA-accredited Veterans Service Organization can help you file for free.</p>
+  <a href="https://www.va.gov/get-help-from-accredited-representative/" target="_blank" rel="noopener noreferrer">Find a VA-accredited representative</a>
+</div>
+  </div>
+</section>
 
-  <!-- FREE RESOURCES -->
-  <section id="resources">
-    <div class="wrap feature">
-      <div>
-        <p class="eyebrow">Free Veteran resources</p>
-        <h2>Useful stuff. No consultation required.</h2>
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Before you buy</h2>
+    <details><summary>Will this get my claim approved?</summary><p>Nobody can promise you that, and you should walk away from anyone who does. The book teaches you how the process works. It isn't legal or medical advice, and it isn't claim preparation or representation.</p></details>
+    <details><summary>Does it really have cussing in it?</summary><p>Yes. It's written the way Veterans talk to each other. If that's not for you, the checklist and guides on this site are free.</p></details>
+    <details><summary>What do I get, and how?</summary><p>A PDF you download right after checkout. Payhip handles the payment and the download.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Sales are final because it's an instant download, so look through the sample pages first. If the file or link gives you trouble, email me and I'll help you fix it. See the <a href="/refund-policy.html">refund policy</a>.</p></details>
+    <details><summary>Can my VSO office use it for training?</summary><p>One copy is for one person. Email daxreciprocated@gmail.com about training use.</p></details>
+  </div>
+</section>
 
-        <p class="section-lead">
-          Use the free VA disability calculator, download the
-          educational checklist, or join our Veteran community
-          for general benefits education and peer discussion.
-          Verify current benefit rules with VA.
-        </p>
-
-        <div class="actions">
-          <a class="button secondary"
-             href="va-decision-letter-guide.html">
-            Read the Free Decision Letter Guide
-          </a>
-
-          <a class="button secondary"
-             href="calculator.html">
-            Open VA Rating Calculator
-          </a>
-
-          <a data-goatcounter-click="checklist-home" class="button secondary"
-             href="Exotic-Veteran-Claim-Prep-Checklist.pdf">
-            Download Free Checklist
-          </a>
-
-          <a data-goatcounter-click="facebook-group-home" class="button secondary"
-             href="https://www.facebook.com/share/g/18bo1Lu1gm/"
-             target="_blank" rel="noopener noreferrer">
-            Join Our Free Veteran Community
-          </a>
-        </div>
-
-        <p class="note">
-          Our Facebook group is for general education and peer
-          support. Please do not post medical records, claim
-          files, Social Security numbers, or other sensitive
-          personal information.
-        </p>
-      </div>
-
-      <div class="panel">
-        <p class="small-caps">
-          Need help with your individual claim?
-        </p>
-
-        <h3>Find an accredited representative.</h3>
-
-        <p>
-          We don't review individual claims, prepare submissions
-          or represent claimants. VA-accredited Veterans Service
-          Organization representatives can assist with claims
-          at no charge.
-        </p>
-
-        <a href="https://www.va.gov/get-help-from-accredited-representative/"
-           target="_blank" rel="noopener noreferrer">
-          Find a VA-accredited representative
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="wrap feature">
-      <div>
-        <p class="eyebrow">About the publisher</p>
-
-        <h2>Veteran-to-Veteran education.</h2>
-
-        <p class="section-lead">
-          DAX Reciprocated LLC publishes educational material
-          under The Exotic Veteran™ brand. The author served
-          in the U.S. Army and later worked as a Veterans
-          Service Officer.
-
-          The goal: help Veterans understand the language and
-          purpose of VA claims paperwork—without pretending
-          every claim has the same answer.
-        </p>
-      </div>
-
-      <div class="panel">
-        <p class="small-caps">Coming later</p>
-
-        <h3>The Exotic Veteran™ Live Classroom</h3>
-
-        <p>
-          Focused classes covering general VA claims concepts,
-          illustrated with fictional training examples and
-          moderated educational Q&A.
-
-          No event is currently scheduled or offered for sale.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap">
-      <p class="eyebrow">Common questions</p>
-      <h2>Before you buy</h2>
-
-      <div class="faq">
-        <details>
-          <summary>Is this personalized claims advice?</summary>
-          <p>
-            No. This is general educational material.
-            It isn't legal or medical advice, claim preparation,
-            filing, representation, or a guarantee of a
-            particular VA outcome.
-
-            For your own claim, seek a VA-accredited representative.
-          </p>
-        </details>
-
-        <details>
-          <summary>
-            Is this book written in the usual VA language?
-          </summary>
-          <p>
-            Not even close. This is a blunt, Veteran-to-Veteran
-            read. It includes profanity, real-world observations,
-            fictional training examples, and practical worksheets.
-          </p>
-        </details>
-
-        <details>
-          <summary>What format will I receive?</summary>
-          <p>
-            The Field Manual is available now as a downloadable
-            digital PDF. Secure checkout and automatic download
-            delivery are handled by Payhip.
-          </p>
-        </details>
-
-        <details>
-          <summary>
-            Can a VSO organization use it to train staff?
-          </summary>
-          <p>
-            Contact the publisher about future organizational
-            training licenses.
-
-            Purchasing a personal copy does not provide
-            classroom redistribution or reproduction rights.
-          </p>
-        </details>
-
-        <details>
-          <summary>
-            Do you offer strategy sessions or individual claim reviews?
-          </summary>
-          <p>
-            No. DAX Reciprocated is not accepting paid
-            claims-consulting clients.
-
-            Product-related questions can be sent to
-            <a href="mailto:daxreciprocated@gmail.com?subject=Field%20Manual%20product%20question">
-              daxreciprocated@gmail.com
-            </a>.
-
-            Please do not email personal medical records
-            or claim files.
-          </p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- PURCHASE SECTION -->
-  <section id="purchase">
-    <div class="wrap">
-      <div class="panel buy-panel">
-        <div>
-          <p class="eyebrow">The field manual</p>
-
-          <h2>Stop guessing. Start understanding.</h2>
-
-          <p id="purchase-note">
-            The full digital Field Manual is available now.
-            Purchase securely through Payhip and receive access
-            to your PDF download after checkout.
-          </p>
-        </div>
-
-        <div>
-          <div class="price">$49</div>
-
-          <a data-goatcounter-click="buy-home-2" id="bottom-buy"
-             class="button"
-             data-buy
-             href="https://payhip.com/b/vZP72">
-            Get the Field Manual — $49
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<section>
+  <div class="wrap panel buy-panel">
+    <div><h2>Read your next VA letter without guessing</h2><p>The full Field Manual as a PDF, yours right after checkout.</p></div>
+    <a class="button" data-goatcounter-click="buy-home-3" href="https://payhip.com/b/vZP72" rel="noopener noreferrer">Get the Field Manual, $49</a>
+  </div>
+</section>
 </main>
-
-<!-- FOOTER / CONTACT -->
-<footer id="contact">
+<footer>
   <div class="wrap footer-cols">
     <div>
       <strong>DAX RECIPROCATED LLC</strong>
-
-      <p>
-        Publisher of The Exotic Veteran™ educational materials.
-      </p>
-
-      <p>
-        © <span id="year"></span> DAX Reciprocated LLC.
-        All rights reserved.
-      </p>
+      <p>Publisher of The Exotic Veteran™ educational materials.</p>
+      <p><a href="/calculator.html">VA Calculator</a> • <a href="/va-decision-letter-guide.html">Decision Letter Guide</a> • <a data-goatcounter-click="facebook-group-home" href="https://www.facebook.com/share/g/18bo1Lu1gm/" target="_blank" rel="noopener noreferrer">Facebook Community</a></p>
+      <p><a href="/privacy.html">Privacy</a> • <a href="/terms.html">Terms</a> • <a href="/refund-policy.html">Refund Policy</a></p>
+      <p>© <span id="year">2026</span> DAX Reciprocated LLC. All rights reserved.</p>
     </div>
-
     <div>
-      <p>
-        General educational information only.
-
-        DAX Reciprocated LLC does not prepare, submit,
-        or represent Veterans in VA claims or appeals;
-        it is not affiliated with or endorsed by the
-        U.S. Department of Veterans Affairs.
-      </p>
-
-      <p>
-        For product questions:
-        <a href="mailto:daxreciprocated@gmail.com?subject=Field%20Manual%20product%20question">
-          daxreciprocated@gmail.com
-        </a>
-      </p>
-
-      <p>
-        Join our free
-        <a data-goatcounter-click="facebook-group-home" href="https://www.facebook.com/share/g/18bo1Lu1gm/"
-           target="_blank" rel="noopener noreferrer">
-          Veteran Community on Facebook
-        </a>
-        for general education and peer discussion.
-      </p>
-
-      <p>
-        <a href="/privacy.html">Privacy</a> •
-    <a href="/terms.html">Terms</a> •
-    <a href="/refund-policy.html">Refund Policy</a>
-      </p>
+      <p>General educational information only. DAX Reciprocated LLC does not prepare, submit, or represent Veterans in VA claims or appeals; it is not affiliated with or endorsed by the U.S. Department of Veterans Affairs.</p>
+      <p>Product questions: <a href="mailto:daxreciprocated@gmail.com">daxreciprocated@gmail.com</a></p>
     </div>
   </div>
 </footer>
-
-<script>
-  const CHECKOUT_URL = "https://payhip.com/b/vZP72";
-
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-  if (CHECKOUT_URL && /^https:\/\//.test(CHECKOUT_URL)) {
-    document.getElementById("launch-status").textContent =
-      "Available Now • Digital Edition";
-
-    document.getElementById("availability-note").textContent =
-      "One-time $49 digital purchase • Download details and policies shown at checkout.";
-
-    document.getElementById("purchase-note").textContent =
-      "Get the full digital Field Manual and practical worksheets. Your secure checkout handles payment and access to your download.";
-
-    document.querySelectorAll("[data-buy]").forEach(a => {
-      a.href = CHECKOUT_URL;
-      a.textContent = "Get the Field Manual — $49";
-      a.rel = "noopener noreferrer";
-    });
-  }
-</script>
-
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 <script data-goatcounter="https://daxreciprocated.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
 
